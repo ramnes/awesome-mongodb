@@ -256,6 +256,7 @@ Services:
 ### Desktop
  - [Compass](https://github.com/mongodb-js/compass) - Free Cross-platform GUI from MongoDB
  - [DocKit](https://github.com/geek-fun/dockit) - Open-source MongoDB GUI client with built-in Data AI Agent for natural language queries, collection management, and import/export. Cross-platform (Tauri + Vue 3).
+ - [Kwerro Studio](https://github.com/Kwerro/kwerro-studio) - Free, open-source cross-platform GUI with unlimited connections, sessions that restore your tabs, a stage-by-stage aggregation builder, a sandboxed mongosh-style shell and dump/restore without MongoDB tools; no account, no telemetry
  - [MongoDB for VS Code](https://marketplace.visualstudio.com/items?itemName=mongodb.mongodb-vscode) - Connect to MongoDB and prototype queries from VS Code
  - [MongoDB MCP Server](https://github.com/mongodb-js/mongodb-mcp-server) - Official Model Context Protocol server for interacting with MongoDB databases and MongoDB Atlas
  - [MongoHub](https://github.com/jeromelebel/MongoHub-Mac) - Mac native client
