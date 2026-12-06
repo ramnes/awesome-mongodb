@@ -298,6 +298,7 @@ Services:
  - [Percona Monitoring and Management](https://github.com/percona/pmm) - Free and open-source platform for managing and monitoring databases performances
  - [SolidPing](https://github.com/fclairamb/solidping) - Self-hosted uptime monitor with a MongoDB ping check and alerting
  - [mongotail](https://github.com/mrsarm/mongotail) - Log all MongoDB queries in a "tail"able way
+ - [cloud-data-status-mcp](https://github.com/theluckystrike/cloud-data-status-mcp) - Live operational status, component health, and incident feeds for MongoDB Atlas over MCP
 
 Services:
 
