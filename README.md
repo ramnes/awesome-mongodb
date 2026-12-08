@@ -343,7 +343,7 @@ Those open-source applications have MongoDB somewhere in their stack:
  - [Countly](https://github.com/countly/countly-server) - Mobile & web analytics and marketing platform built with Node.js
  - [Errbit](https://github.com/errbit/errbit) - A Ruby on Rails based tool for collecting and managing errors from other applications.
  - [FactorJS](https://github.com/fiction-com/factor) - JavaScript CMS built with Mongoose
- - [GrandNode](https://github.com/grandnode/grandnode) - Multi-platform e-commerce shopping cart built with ASP.NET
+ - [GrandNode](https://github.com/grandnode/grandnode2) - Multi-store e-commerce platform built with ASP.NET Core
  - [LastSaaS](https://github.com/jonradoff/lastsaas) - Open-source SaaS platform foundation with multi-tenant auth, Stripe billing, and MCP server, built with Go and MongoDB
  - [Leanote](https://github.com/leanote/leanote) - Evernote clone built with Go
  - [NodeBB](https://github.com/NodeBB/NodeBB) - Node.js based forum software ("built for the modern web")
