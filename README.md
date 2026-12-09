@@ -328,6 +328,7 @@ Services:
  - [mongo-express](https://github.com/mongo-express/mongo-express) - Web-based admin interface built with Express
  - [mongoadmin](https://github.com/thomasst/mongoadmin) - Admin interface built with Django
  - [Mongoku](https://github.com/huggingface/Mongoku) - MongoDB client for the web
+ - [Mongonaut](https://github.com/withzu/mongonaut) - Self-hosted MongoDB web GUI with Docker deployment and OpenID Connect support.
  - [Rockmongo](https://github.com/iwind/rockmongo) - PHPMyAdmin for MongoDB, sort of
 
 Services:
