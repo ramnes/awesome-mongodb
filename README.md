@@ -264,6 +264,7 @@ Services:
  - [WebDB](https://github.com/WebDB-App/app) – Web-based and open-source "efficient database IDE". Provides ERDs, data generators, an AI assistant, a NoSQL structure manager, a time machine, auto-completion and more
 
 Services:
+ - [1bench](https://1bench.dev/mongodb) - Native cross-platform desktop client for MongoDB alongside two dozen other relational, document, key-value, vector, and search engines
   - [Beekeeper Studio](https://www.beekeeperstudio.io/db/mongodb-client/) - Cross-platform database manager with native MongoDB support in the paid tiers (Professional and Business), plus MySQL, Postgres, SQLite, and more.
  - [BsonJet](https://bsonjet.com) - Native cross-platform GUI (no Electron, no Java), free for personal use; copy databases between servers, encrypted backups, replica set health
  - [DataGrip](https://www.jetbrains.com/datagrip/) - Cross-platform JetBrains' IDE
