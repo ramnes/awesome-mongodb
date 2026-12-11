@@ -260,7 +260,7 @@ Services:
  - [MongoDB MCP Server](https://github.com/mongodb-js/mongodb-mcp-server) - Official Model Context Protocol server for interacting with MongoDB databases and MongoDB Atlas
  - [MongoHub](https://github.com/jeromelebel/MongoHub-Mac) - Mac native client
  - [MQLens](https://github.com/mqlens/mqlens-mongodb) - Free, native, cross-platform GUI with all auth modes, TLS/SSH/SOCKS5, aggregation explain plans, schema analysis, GridFS, embedded mongosh and an optional AI query assistant; encrypted credentials, zero telemetry
- - [tablex](https://github.com/tablex-org/tablex) - Native desktop database client written in Rust with document and tree views, an aggregation builder and inline editing for MongoDB, plus PostgreSQL, MySQL, SQLite, Redis and more
+ - [tablex](https://github.com/tablex-org/tablex) - Fast, native, cross-platform (macOS, Linux, Windows) Apache-2.0 database client written in Rust: table, tree and JSON document views with inline editing, mongosh-style scripts that also accept SQL SELECT, a visual aggregation builder with per-stage output, explain plans, process list, server dashboard and backup/restore; also PostgreSQL, MySQL, SQL Server, Oracle, SQLite, Redis and more
  - [Tabularis MongoDB plugin](https://github.com/TabularisDB/tabularis-mongodb-plugin) - MongoDB support for the Tabularis desktop client, including collection browsing, document queries and aggregation pipelines
  - [WebDB](https://github.com/WebDB-App/app) – Web-based and open-source "efficient database IDE". Provides ERDs, data generators, an AI assistant, a NoSQL structure manager, a time machine, auto-completion and more
 
