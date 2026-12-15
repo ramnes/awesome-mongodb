@@ -221,7 +221,6 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing. F
 
 ## Tools
 ### Administration
- - [Hedgerow](https://github.com/benc-data/hedgerow) - Proxy that encrypts chosen fields before they reach MongoDB or PostgreSQL, with blind-index lookups, masked views for other users and canary alerts (beta)
  - [mgob](https://github.com/stefanprodan/mgob) - Full-featured MongoDB dockerized backup agent
  - [mongoctl](https://github.com/mongolab/mongoctl) - Manage MongoDB servers and replica sets using JSON configurations
  - [mongodb-tools](https://github.com/jwilder/mongodb-tools) - Three neat Python scripts to work with collections and indexes
@@ -230,6 +229,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing. F
  - [nginx-gridfs](https://github.com/mdirolf/nginx-gridfs) - Nginx module for serving files from GridFS
  - [pt-mongodb-query-digest](https://www.percona.com/doc/percona-toolkit/LATEST/pt-mongodb-query-digest.html) - Aggregates queries from query profiler and reports query usage statistics
  - [pt-mongodb-summary](https://www.percona.com/doc/percona-toolkit/LATEST/pt-mongodb-summary.html) - MongoDB cluster status overview command line tool
+ - [Hedgerow](https://github.com/benc-data/hedgerow) - Proxy that encrypts chosen fields before they reach MongoDB or PostgreSQL, with blind-index lookups, masked views for other users and canary alerts (beta)
 
 Services:
  - [MongoDB Atlas](https://www.mongodb.com/products/platform) - MongoDB Inc. DBaaS offer (works with AWS, Azure, or GCP)
