@@ -221,6 +221,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing. F
 
 ## Tools
 ### Administration
+ - [Hedgerow](https://github.com/benc-data/hedgerow) - Proxy that encrypts chosen fields before they reach MongoDB or PostgreSQL, with blind-index lookups, masked views for other users and canary alerts (beta)
  - [mgob](https://github.com/stefanprodan/mgob) - Full-featured MongoDB dockerized backup agent
  - [mongoctl](https://github.com/mongolab/mongoctl) - Manage MongoDB servers and replica sets using JSON configurations
  - [mongodb-tools](https://github.com/jwilder/mongodb-tools) - Three neat Python scripts to work with collections and indexes
