@@ -251,6 +251,7 @@ Services:
  - [chef-mongodb](https://github.com/edelight/chef-mongodb) - Chef cookbook
  - [DockerHub Official Docker Image](https://hub.docker.com/_/mongo/)
  - [Helm Chart](https://github.com/helm/charts/tree/master/stable/mongodb)
+ - [mongodb-operator](https://github.com/KeiaiLab/mongodb-operator) - Lightweight MIT Kubernetes operator for vanilla MongoDB 8.0–9.0 ReplicaSets, Sharded Clusters, and self-managed $search/$vectorSearch (mongot)
  - [puppet-mongodb](https://github.com/voxpupuli/puppet-mongodb) - Puppet module (formerly puppetlabs-mongodb)
 
 ### Desktop
