@@ -99,6 +99,9 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing. F
 ### Ballerina
  - [ballerina-mongodb](https://github.com/ballerina-platform/module-ballerinax-mongodb) - Official Ballerina driver
 
+### Blood
+- [mongo.blood](https://github.com/infinitytmbots/mongo.blood) - Community MongoDB driver for Blood-lang
+
 ### C
  - [mongo-c-driver](https://github.com/mongodb/mongo-c-driver) - Official C driver
 
