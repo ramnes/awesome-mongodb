@@ -91,6 +91,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing. F
 
 ### More
  - [MongoDB source code](https://github.com/mongodb/mongo)
+ - [MongoDB Support Dates (Version Dude)](https://versiondude.net/support/mongodb) - Every MongoDB release line with its latest patch, end-of-life date and days remaining, from endoflife.date data.
  - [MongoDB University](https://learn.mongodb.com/) - Certifications and free online courses
  - [MongoDB 101 by Academy 3T](https://studio3t.com/academy/) - Free and self-paced MongoDB courses for beginners
 
