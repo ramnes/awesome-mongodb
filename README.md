@@ -242,6 +242,7 @@ Services:
  - [mongo-hadoop](https://github.com/mongodb/mongo-hadoop) - Hadoop connector
  - [Mongolastic](https://github.com/ozlerhakan/mongolastic) - MongoDB to Elasticsearch (and vice-versa) migration tool
  - [OLake](https://github.com/datazip-inc/olake) - Open-source MongoDB to Apache Iceberg replication using change streams or oplog CDC, with parallel full loads. Written in Go
+ - [Rivet](https://github.com/rivet-lab/rivet) - MongoDB export to Parquet or CSV files, in batch or from change streams, with loading into BigQuery, Snowflake or ClickHouse. Written in Rust
 
 Services:
  - [Cluster to cluster sync](https://www.mongodb.com/products/cluster-to-cluster-sync) - MongoDB Inc. solution for continuous data sync between separate clusters
